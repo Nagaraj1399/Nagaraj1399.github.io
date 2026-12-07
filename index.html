@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nagarajan R · AI Engineer Portfolio</title>
+<meta name="description" content="Nagarajan R - AI Engineer, Cloud Engineer (Google Cloud ACE) and hackathon builder. 69 agentic AI projects.">
+<style>
+:root{--bg:#070b16;--card:#0f1629cc;--line:#ffffff14;--txt:#e6edf3;--mut:#9aa6b8;--a:#ff6b6b;--b:#48dbfb;--c:#feca57}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Ubuntu,system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--txt);overflow-x:hidden;min-height:100vh}
+a{color:inherit;text-decoration:none}
+.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.bgfx:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at 50% 0,#000 30%,transparent 75%)}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:float 16s ease-in-out infinite}
+.o1{width:520px;height:520px;background:#ff6b6b;top:-160px;right:-120px}
+.o2{width:460px;height:460px;background:#0891b2;bottom:-180px;left:-140px;animation-delay:-6s}
+.o3{width:300px;height:300px;background:#feca57;top:40%;left:45%;opacity:.25;animation-delay:-10s}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,-40px)}}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;backdrop-filter:blur(14px);background:#070b16aa;border-bottom:1px solid var(--line)}
+.logo{font-weight:900;font-size:20px;background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links{display:flex;gap:10px;flex-wrap:wrap}
+.pill{padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#ffffff0a;font-size:13px;font-weight:600;transition:.25s}
+.pill:hover{border-color:var(--b);background:#22d3ee1a;transform:translateY(-2px)}
+header{padding:70px 5vw 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center;max-width:1240px;margin:auto}
+.hi{color:var(--mut);font-size:18px;font-weight:600;opacity:0;animation:up .8s .1s forwards}
+h1{font-size:clamp(44px,7vw,84px);line-height:1.02;font-weight:900;margin:8px 0 14px;background:linear-gradient(90deg,#ff6b6b,#feca57,#1dd1a1,#48dbfb,#a29bfe,#ff9ff3,#ff6b6b);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .9s .25s both,shift 8s linear infinite}
+@keyframes shift{to{background-position:300% 0}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.role{font-family:Consolas,'Courier New',monospace;font-size:clamp(17px,2.2vw,22px);color:var(--b);min-height:32px}
+.role .cur{display:inline-block;width:10px;background:var(--b);margin-left:3px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mut);max-width:620px;margin:18px 0 26px;line-height:1.6;font-size:16px}
+.stats{display:flex;gap:14px;flex-wrap:wrap}
+.stat{padding:14px 18px;border-radius:18px;background:var(--card);border:1px solid var(--line);min-width:130px;opacity:0;animation:up .7s forwards}
+.stat b{display:block;font-size:28px;font-weight:900;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mut);font-size:13px;font-weight:600}
+.cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{padding:13px 22px;border-radius:14px;font-weight:800;font-size:15px;transition:.25s;border:1px solid var(--line)}
+.btn.main{background:linear-gradient(90deg,#7c3aed,#0891b2);border:0;box-shadow:0 10px 30px #7c3aed55}
+.btn:hover{transform:translateY(-3px)}
+.hero-bot{display:flex;justify-content:center}
+.hero-bot svg{width:min(320px,100%);animation:hover 3.4s ease-in-out infinite;filter:drop-shadow(0 30px 40px #7c3aed55)}
+@keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.hb-arm{transform-box:fill-box;transform-origin:50% 100%;animation:wave 1.6s ease-in-out infinite}
+@keyframes wave{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(24deg)}}
+.hb-eye{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.glow{animation:glow 1.2s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.35}to{opacity:1}}
+main{max-width:1240px;margin:auto;padding:10px 5vw 140px}
+.toolbar{position:sticky;top:62px;z-index:15;display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 0;background:linear-gradient(var(--bg) 70%,transparent)}
+.chip{cursor:pointer;padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;color:var(--txt);font-weight:700;font-size:13px;transition:.2s}
+.chip.on{background:linear-gradient(90deg,#7c3aed,#0891b2);border-color:transparent}
+.search{flex:1;min-width:200px;padding:11px 16px;border-radius:14px;border:1px solid var(--line);background:#0f1629;color:var(--txt);font-size:14px;outline:none}
+.search:focus{border-color:var(--b)}
+.sec{margin-top:40px}
+.sec h2{font-size:clamp(24px,3vw,32px);font-weight:900;display:flex;align-items:center;gap:12px}
+.sec h2 em{font-style:normal;background:linear-gradient(90deg,var(--c1),var(--c2),#feca57);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec h2 small{font-size:13px;padding:5px 12px;border-radius:999px;background:linear-gradient(90deg,var(--c1),var(--c2));color:#0b1020;font-weight:800}
+.sec p.sub{color:var(--mut);margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;gap:10px;padding:20px 20px 18px;border-radius:20px;background:var(--card);border:1px solid var(--line);overflow:hidden;cursor:pointer;opacity:0;transform:translateY(30px) scale(.97);transition:opacity .6s,transform .6s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.card.in{opacity:1;transform:none}
+.card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:linear-gradient(var(--c1),var(--c2))}
+.card:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,#ffffff12,transparent);transform:skewX(-20deg);transition:left .8s}
+.card:hover{border-color:color-mix(in srgb,var(--c2) 60%,transparent);box-shadow:0 18px 40px -18px var(--c1)}
+.card:hover:after{left:130%}
+.card .top{display:flex;align-items:center;gap:12px}
+.card .top .lang{margin-left:auto}
+.badge{position:relative;width:54px;height:54px;border-radius:16px;background:linear-gradient(135deg,var(--c1),var(--c2));display:grid;place-items:center;flex:none;box-shadow:0 10px 24px -10px var(--c2);transition:transform .4s cubic-bezier(.2,1.4,.4,1)}
+.badge svg{width:28px;height:28px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.badge b{position:absolute;right:-8px;bottom:-7px;font-size:10px;font-weight:900;padding:2px 6px;border-radius:999px;background:#0b1020;border:1.5px solid var(--c2);color:#fff}
+.card:hover .badge{transform:rotate(-8deg) scale(1.1)}
+.num{font-weight:900;background:linear-gradient(90deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lang{font-size:12px;font-weight:700;color:#c9d1d9;padding:4px 10px;border-radius:999px;background:#ffffff0d;display:flex;gap:6px;align-items:center}
+.lang i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.card h3{font-size:18px;font-weight:800;line-height:1.3}
+.card p{color:var(--mut);font-size:14px;line-height:1.5;flex:1}
+.open{align-self:flex-end;padding:9px 16px;border-radius:999px;font-weight:800;font-size:13px;border:1px solid color-mix(in srgb,var(--c2) 70%,transparent);background:color-mix(in srgb,var(--c1) 14%,transparent);transition:.2s}
+.card:hover .open{background:linear-gradient(90deg,var(--c1),var(--c2));color:#0b1020}
+.open.pressed{transform:scale(.9);background:linear-gradient(90deg,var(--c1),var(--c2));color:#0b1020;box-shadow:0 0 0 6px color-mix(in srgb,var(--c2) 35%,transparent)}
+.hide{display:none}
+.empty{color:var(--mut);padding:40px 0;text-align:center}
+/* walking guide robot */
+#guide{position:fixed;left:24px;top:calc(100vh - 150px);width:84px;height:120px;z-index:50;pointer-events:none;transition-property:left,top;transition-timing-function:linear}
+#guide .flip{transition:transform .2s}
+#guide.left .flip{transform:scaleX(-1)}
+#guide .bodyb{animation:idle 2.6s ease-in-out infinite}
+@keyframes idle{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+#guide.walking .bodyb{animation:stepb .3s ease-in-out infinite alternate}
+@keyframes stepb{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+#guide .lg,#guide .am{transform-box:fill-box;transform-origin:50% 0}
+#guide.walking .lg1,#guide.walking .am2{animation:sw .3s ease-in-out infinite alternate}
+#guide.walking .lg2,#guide.walking .am1{animation:sw .3s ease-in-out infinite alternate-reverse}
+@keyframes sw{from{transform:rotate(26deg)}to{transform:rotate(-26deg)}}
+#guide.press .am1{animation:press .7s ease-in-out forwards}
+@keyframes press{0%{transform:rotate(0)}60%{transform:rotate(-135deg)}100%{transform:rotate(-120deg)}}
+#guide .pupil{transition:transform .15s}
+#bubble{position:absolute;bottom:112px;left:6px;white-space:nowrap;background:#fff;color:#0b1020;font-weight:800;font-size:13px;padding:8px 12px;border-radius:14px 14px 14px 4px;box-shadow:0 8px 24px #0006;transform-origin:0 100%;animation:pop .4s cubic-bezier(.2,1.4,.4,1)}
+#guide.left #bubble{left:auto;right:6px;border-radius:14px 14px 4px 14px}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+footer{text-align:center;color:var(--mut);padding:30px 5vw 120px;border-top:1px solid var(--line)}
+@media (max-width:820px){header{grid-template-columns:1fr;padding-top:40px}.hero-bot{order:-1}.hero-bot svg{width:190px}nav .links .pill:nth-child(n+3){display:none}#guide{transform:scale(.8);transform-origin:0 100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bgfx"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+<nav>
+ <a class="logo" href="#top">&lt;Nagarajan R /&gt;</a>
+ <div class="links">
+  <a class="pill" href="#projects">Projects</a>
+  <a class="pill" href="https://github.com/Nagaraj1399" target="_blank" rel="noopener">GitHub</a>
+  <a class="pill" href="https://www.linkedin.com/in/nagarajan-r-434751200" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="pill" href="https://devpost.com/nagarajan1320" target="_blank" rel="noopener">Devpost</a>
+ </div>
+</nav>
+<header id="top">
+ <div>
+  <div class="hi">Hi there 👋 I'm</div>
+  <h1>Nagarajan R</h1>
+  <div class="role"><span id="role"></span><span class="cur">&nbsp;</span></div>
+  <p class="lead">I build agentic AI products — real-time voice agents, compliance copilots, fraud intelligence and civic platforms — on Gemini and Google Cloud. Click any project and my robot will walk you there.</p>
+  <div class="stats">
+   <div class="stat" style="animation-delay:.5s"><b data-count="69">0</b><span>Projects shipped</span></div>
+   <div class="stat" style="animation-delay:.65s"><b data-count="5">0</b><span>Domains</span></div>
+   <div class="stat" style="animation-delay:.8s"><b>ACE</b><span>Google Cloud certified</span></div>
+  </div>
+  <div class="cta">
+   <a class="btn main" href="#projects">🤖 Explore projects</a>
+   <a class="btn" href="mailto:nagarajanr1399@gmail.com">✉️ Hire me</a>
+  </div>
+ </div>
+ <div class="hero-bot">
+  <svg viewBox="0 0 200 260" aria-hidden="true">
+   <defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset=".5" stop-color="#feca57"/><stop offset="1" stop-color="#48dbfb"/></linearGradient></defs>
+   <ellipse cx="100" cy="250" rx="60" ry="8" fill="#000" opacity=".35"/>
+   <line x1="100" y1="30" x2="100" y2="10" stroke="url(#hg)" stroke-width="5"/><circle class="glow" cx="100" cy="8" r="9" fill="#22d3ee"/>
+   <rect x="46" y="30" width="108" height="86" rx="26" fill="url(#hg)"/><rect x="56" y="40" width="88" height="66" rx="18" fill="#0b1020"/>
+   <g class="hb-eye"><rect x="70" y="58" width="20" height="22" rx="10" fill="#22d3ee"/><rect x="110" y="58" width="20" height="22" rx="10" fill="#22d3ee"/></g>
+   <path d="M80 90 Q100 102 120 90" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+   <rect x="34" y="62" width="12" height="26" rx="5" fill="url(#hg)"/><rect x="154" y="62" width="12" height="26" rx="5" fill="url(#hg)"/>
+   <rect x="88" y="116" width="24" height="10" fill="#334155"/>
+   <rect x="56" y="124" width="88" height="84" rx="20" fill="url(#hg)"/><rect x="70" y="138" width="60" height="44" rx="10" fill="#0b1020"/>
+   <circle class="glow" cx="100" cy="160" r="11" fill="#a78bfa"/>
+   <rect x="32" y="132" width="22" height="58" rx="11" fill="url(#hg)"/>
+   <g class="hb-arm"><rect x="146" y="86" width="22" height="58" rx="11" fill="url(#hg)"/><circle cx="157" cy="82" r="13" fill="url(#hg)"/></g>
+   <rect x="70" y="208" width="20" height="32" rx="8" fill="url(#hg)"/><rect x="110" y="208" width="20" height="32" rx="8" fill="url(#hg)"/>
+  </svg>
+ </div>
+</header>
+<main id="projects">
+ <div class="toolbar" id="chips"><input class="search" id="q" placeholder="Search projects… (voice, fraud, Gemini)" aria-label="Search projects"></div>
+ <div id="list"></div>
+ <div class="empty hide" id="empty">No project matches that search.</div>
+</main>
+<footer>Built with 💜 by Nagarajan R · Madurai, India · <a href="mailto:nagarajanr1399@gmail.com">nagarajanr1399@gmail.com</a></footer>
+
+<div id="guide" aria-hidden="true">
+ <div id="bubble">Hi! Click any project — I'll walk you there 👇</div>
+ <svg class="flip" viewBox="-42 -100 84 108" width="84" height="108">
+  <defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9ff3"/><stop offset="1" stop-color="#48dbfb"/></linearGradient></defs>
+  <ellipse cx="0" cy="4" rx="22" ry="4" fill="#000" opacity=".35"/>
+  <g class="bodyb">
+   <g class="lg lg1"><rect x="-12" y="-20" width="9" height="22" rx="4.5" fill="url(#gg)"/></g>
+   <g class="lg lg2"><rect x="3" y="-20" width="9" height="22" rx="4.5" fill="url(#gg)"/></g>
+   <g class="am am2"><rect x="-26" y="-44" width="8" height="22" rx="4" fill="url(#gg)"/></g>
+   <rect x="-18" y="-47" width="36" height="29" rx="9" fill="url(#gg)"/>
+   <circle class="glow" cx="0" cy="-33" r="5" fill="#0b1020"/>
+   <line x1="0" y1="-86" x2="0" y2="-95" stroke="url(#gg)" stroke-width="3"/><circle class="glow" cx="0" cy="-97" r="4.5" fill="#34d399"/>
+   <rect x="-22" y="-86" width="44" height="37" rx="12" fill="url(#gg)"/>
+   <rect x="-17" y="-81" width="34" height="27" rx="8" fill="#0b1020"/>
+   <g class="hb-eye"><circle cx="-8" cy="-68" r="5" fill="#22d3ee"/><circle cx="8" cy="-68" r="5" fill="#22d3ee"/>
+    <circle class="pupil" cx="-8" cy="-68" r="2" fill="#fff"/><circle class="pupil" cx="8" cy="-68" r="2" fill="#fff"/></g>
+   <rect x="-6" y="-60" width="12" height="3" rx="1.5" fill="#34d399"/>
+   <g class="am am1"><rect x="18" y="-44" width="8" height="22" rx="4" fill="url(#gg)"/></g>
+  </g>
+ </svg>
+</div>
+
+<script>
+const DATA=[{"key":"agentic","title":"Agentic & Voice AI","sub":"Autonomous agents, real-time voice and Gemini-powered workflows","c1":"#a78bfa","c2":"#22d3ee","items":[["shiftdesk-ai","Real-time voice operations agent with sentiment gating and specialist escalation","TypeScript","M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M5.5 11a6.5 6.5 0 0 0 13 0 M12 17.5V21 M8.5 21h7","#ff7675","#d63031","SA"],["shiftdesk","Operations desk for live shift and voice workflows","TypeScript","M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M5.5 11a6.5 6.5 0 0 0 13 0 M12 17.5V21 M8.5 21h7","#81ecec","#00cec9","SH"],["voiceops-realtime-voice-agent","Real-time voice operations platform","TypeScript","M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M5.5 11a6.5 6.5 0 0 0 13 0 M12 17.5V21 M8.5 21h7","#48dbfb","#0abde3","VR"],["persona-wars-nestiq-voice","Flagsmith A/B experiment and buyer lookup API for a voice agent","TypeScript","M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M5.5 11a6.5 6.5 0 0 0 13 0 M12 17.5V21 M8.5 21h7","#a29bfe","#6c5ce7","PW"],["Arzi-Voice-Petition-Writer","Voice petition writer","TypeScript","M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 15.5h6 M9 9h2","#f8a5c2","#f78fb3","AV"],["NVIDIA-Nemotron-workflow-intelligence","Workflow agent with DAG pipelines, built on NVIDIA Nemotron","TypeScript","M6 6a2 2 0 1 0 0 .01z M18 6a2 2 0 1 0 0 .01z M12 18a2 2 0 1 0 0 .01z M6 8l5 8.5 M18 8l-5 8.5 M8 6h8","#1dd1a1","#10ac84","NN"],["cascadedirector-agentic-cinema","Film production supervisor and continuity auditor on Gemini and ClickHouse","TypeScript","M3 6h18v13H3z M3 10h18 M7 6l2 4 M12 6l2 4 M17 6l2 4 M10 13.5v3.5l3.5-1.75z","#fdcb6e","#e17055","CA"],["ops-productivity-assistant-cloudrun","Daily ops agent tracking sales and inventory on Cloud Run","TypeScript","M4 20V4 M4 20h16 M8 16v-4 M12 16V8 M16 16v-6 M20 7l-4 3-4-2-4 4","#c56cf0","#7158e2","OP"],["Database-Safety-Agent","Database safety agent","TypeScript","M12 3c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3z M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3","#ff9ff3","#f368e0","DS"],["mediaflow-ai","Media automation pipeline using Gemini and Cloudinary","TypeScript","M3 6h18v13H3z M3 10h18 M7 6l2 4 M12 6l2 4 M17 6l2 4 M10 13.5v3.5l3.5-1.75z","#55efc4","#00b894","MA"],["flowpilot-ai","Phone-first productivity autopilot with on-device AI","TypeScript","M12 15c-1.5 0-3-1.5-3-3 0-5 3-9 3-9s3 4 3 9c0 1.5-1.5 3-3 3z M9 12l-3 2.5V18l3-2 M15 12l3 2.5V18l-3-2 M12 18v3","#7bed9f","#2ed573","FA"],["-Proactive-AI-Task-Scheduler-Planner","Proactive AI task scheduler and planner","TypeScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7v5l3.5 2.5","#feca57","#ff9f43","PA"],["gemini-journal-ai","Private AI journaling space with Gemini, voice agent and goals","TypeScript","M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 15.5h6 M9 9h2","#fd79a8","#e84393","GJ"],["coding-task-factory","Benchmark task factory with self-healing reference generation and a pytest suite","Python","M8.5 7 3.5 12l5 5 M15.5 7l5 5-5 5 M13.5 4.5l-3 15","#ffa502","#ff6348","CT"],["visionforge-ai","VisionForge AI","TypeScript","M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z","#54a0ff","#5f27cd","VA"],["DECISIONTWIN-AI","DecisionTwin AI","TypeScript","M6 6a2 2 0 1 0 0 .01z M18 6a2 2 0 1 0 0 .01z M12 18a2 2 0 1 0 0 .01z M6 8l5 8.5 M18 8l-5 8.5 M8 6h8","#74b9ff","#0984e3","DA"],["Prospect-Assist-AI","Prospect Assist AI","TypeScript","M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6 M16 4.5a3.5 3.5 0 0 1 0 6.5 M18 14c2 .6 3.5 2.6 3.5 6","#70a1ff","#1e90ff","PA"],["AI-Recruiter-POC","AI recruiter proof of concept","JavaScript","M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6 M16 4.5a3.5 3.5 0 0 1 0 6.5 M18 14c2 .6 3.5 2.6 3.5 6","#00d2d3","#01a3a4","AR"],["shl-assessment-recommender","SHL assessment recommender","Python","M2 9.5 12 5l10 4.5-10 4.5z M6 11.5v4.5c2 2 10 2 12 0v-4.5 M22 9.5v5","#ffeaa7","#fab1a0","SA"],["AI-PROJECT","AI project","Python","M12 3l2 5.5L19.5 10.5 14 12.5 12 18l-2-5.5-5.5-2L10 8.5z M19 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z","#ff6b6b","#feca57","AP"],["agent","Agent","TypeScript","M6 9h12v10H6z M12 9V5.5 M12 4.5h.01 M9.5 13h.01 M14.5 13h.01 M9.5 16h5 M3.5 12.5v3 M20.5 12.5v3","#ff7675","#d63031","AG"],["Agentic-Ai","Agentic AI for IPL","TypeScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5l3.5 2.5-1.3 4h-4.4L8.5 10z M12 3v4.5 M15.5 10l4.8-1.5 M14.2 14l2.8 4 M9.8 14 7 18 M8.5 10 3.7 8.5","#81ecec","#00cec9","AA"],["buildwithai","Build with AI","TypeScript","M8.5 7 3.5 12l5 5 M15.5 7l5 5-5 5 M13.5 4.5l-3 15","#48dbfb","#0abde3","BU"]]},{"key":"civic","title":"GovTech, Civic & Smart Cities","sub":"Digital public infrastructure, citizen services and sustainability","c1":"#34d399","c2":"#60a5fa","items":[["BharathPulse-AI","Multilingual agentic AI civic platform with voice interaction","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#a29bfe","#6c5ce7","BA"],["BHARATPULSE-AI","India's AI operating system for future cities","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#f8a5c2","#f78fb3","BA"],["bricks-digital-infrastructure","BRICS digital public infrastructure with voice agent and CapEx planning","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#1dd1a1","#10ac84","BD"],["brics-pulsegov-dpi","Sovereign DPI portal and citizen grievance management","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#fdcb6e","#e17055","BP"],["brics-pulsegov-dpii","BRICS PulseGov digital public infrastructure","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#c56cf0","#7158e2","BP"],["civicpulse-dpi-taskmaster","Municipal incident triage agent on Gemini and Google Cloud","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#ff9ff3","#f368e0","CD"],["dpi-taskmaster","DPI Taskmaster","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#55efc4","#00b894","DT"],["Dhaya_01","Bengaluru road hazard evidence chain","TypeScript","M8 3 4 21 M16 3l4 18 M12 4v2.5 M12 10.5v3 M12 17.5V20","#7bed9f","#2ed573","D0"],["SMART-CITY-AI-AGENT","Smart city AI agent","TypeScript","M3 21h18 M5 21V9l5-3v15 M10 21V4l6 3v14 M16 21v-9h3v9 M7 12h1 M7 15h1 M12.5 9h1 M12.5 12h1 M12.5 15h1","#feca57","#ff9f43","SC"],["Citizen-assistance","Citizen assistance","TypeScript","M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6 M16 4.5a3.5 3.5 0 0 1 0 6.5 M18 14c2 .6 3.5 2.6 3.5 6","#fd79a8","#e84393","CA"],["People-s-Priorities---AI-for-Constituency","People's Priorities - AI for constituency","TypeScript","M5 11h14v10H5z M8 11V4h8v7 M10 7.5l1.5 1.5L14 6 M8 16h8","#ffa502","#ff6348","PP"],["Election-Assistant","Election assistant","TypeScript","M5 11h14v10H5z M8 11V4h8v7 M10 7.5l1.5 1.5L14 6 M8 16h8","#54a0ff","#5f27cd","EA"],["ksp-crime-app","KSP crime app","JavaScript","M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z","#74b9ff","#0984e3","KC"],["SaafHawa-Clean-Air-Companion","Clean air companion","TypeScript","M3 8h11a3 3 0 1 0-3-3 M3 12h15a3 3 0 1 1-3 3 M3 16h7","#70a1ff","#1e90ff","SC"],["EcoPulse","Carbon footprint awareness platform - track, reduce and gamify your footprint","JavaScript","M5 19C5 10 10 4.5 20 4c.4 9.5-5 15-12.5 15 M5 19c3-4 6-6.5 10-8.5","#00d2d3","#01a3a4","EC"],["-EcoPulse-project","EcoPulse project","","M5 19C5 10 10 4.5 20 4c.4 9.5-5 15-12.5 15 M5 19c3-4 6-6.5 10-8.5","#ffeaa7","#fab1a0","EP"]]},{"key":"fintech","title":"FinTech, Security & Compliance","sub":"Fraud defence, compliance copilots and risk intelligence","c1":"#f472b6","c2":"#fbbf24","items":[["ScamShield","ScamShield","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#ff6b6b","#feca57","SC"],["scamshield-ai","AI simulator training users against financial scams","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#ff7675","#d63031","SA"],["ScamShield-alert","ScamShield alert","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#81ecec","#00cec9","SA"],["scamshields","ScamShield","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#48dbfb","#0abde3","SC"],["ResolvAI-","Autonomous UPI dispute investigator","TypeScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M9 8h6 M9 11h6 M11 8c3 0 3 3 0 3H9l5 5","#a29bfe","#6c5ce7","RE"],["TigerGraph-Agentic-Fraud-Investigation-Next-Best-Action-System","Agentic fraud investigation using TigerGraph and GraphRAG","CSS","M6 6a2 2 0 1 0 0 .01z M18 6a2 2 0 1 0 0 .01z M12 18a2 2 0 1 0 0 .01z M6 8l5 8.5 M18 8l-5 8.5 M8 6h8","#f8a5c2","#f78fb3","TA"],["regulatrace-ai-compliances","AI compliance workbench mapping mandates to banking controls","TypeScript","M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 15.5h6 M9 9h2","#1dd1a1","#10ac84","RA"],["regulatrace-ai-compliance","AI compliance workbench mapping mandates to banking controls","TypeScript","M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 15.5h6 M9 9h2","#fdcb6e","#e17055","RA"],["Paalan-Proactive-MSME-Compliance-Copilot","Proactive MSME compliance copilot","TypeScript","M6 3h8l4 4v14H6z M14 3v4h4 M9 12h6 M9 15.5h6 M9 9h2","#c56cf0","#7158e2","PP"],["ReturnIQ-Cost-Sensitive-Return-Abuse-Decision-Engine-is-published-","Cost-sensitive return abuse decision engine","TypeScript","M12 3 3.5 7.5v9L12 21l8.5-4.5v-9z M3.5 7.5 12 12l8.5-4.5 M12 12v9","#ff9ff3","#f368e0","RC"],["AuricLens-MCX-Gold-Futures-Relative-Value-Intelligence-","MCX gold futures relative-value intelligence","TypeScript","M4 20V4 M4 20h16 M8 16v-4 M12 16V8 M16 16v-6 M20 7l-4 3-4-2-4 4","#55efc4","#00b894","AM"],["DealGuard","DealGuard","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#7bed9f","#2ed573","DE"],["DealGuard-","DealGuard","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#feca57","#ff9f43","DE"],["Digital-Wealth-Management","Digital wealth management","TypeScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M9 8h6 M9 11h6 M11 8c3 0 3 3 0 3H9l5 5","#fd79a8","#e84393","DW"],["cnapp-security-dashboard","React, Zustand and Tailwind cloud security dashboard","JavaScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#ffa502","#ff6348","CS"],["Attestor","Product behaviour proof tool","TypeScript","M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z M8.5 12l2.5 2.5 4.5-5","#54a0ff","#5f27cd","AT"]]},{"key":"life","title":"Education & Everyday Life","sub":"Learning partners, events and daily-life helpers","c1":"#fb923c","c2":"#f472b6","items":[["Shiksha","AI learning partner for state-board classrooms","TypeScript","M2 9.5 12 5l10 4.5-10 4.5z M6 11.5v4.5c2 2 10 2 12 0v-4.5 M22 9.5v5","#74b9ff","#0984e3","SH"],["Shiksha_2.0","AI learning partner for state-board classrooms - v2","TypeScript","M2 9.5 12 5l10 4.5-10 4.5z M6 11.5v4.5c2 2 10 2 12 0v-4.5 M22 9.5v5","#70a1ff","#1e90ff","S2"],["EduAgent-Ecosystem-OS","Education platform with AI mock interviews and parent reporting","TypeScript","M2 9.5 12 5l10 4.5-10 4.5z M6 11.5v4.5c2 2 10 2 12 0v-4.5 M22 9.5v5","#00d2d3","#01a3a4","EE"],["HaanJi","Wedding concierge and ops workbench","TypeScript","M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.5 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z","#ffeaa7","#fab1a0","HA"],["shagunbook","Voice-first wedding shagun and vendor ledger","HTML","M12 20s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.5 4.2 4.2 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z","#ff6b6b","#feca57","SH"],["cooking-to-do-list","Cooking to-do list","TypeScript","M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z M2 11h20 M9 4c-1 1.5 1 2.5 0 4 M13 4c-1 1.5 1 2.5 0 4","#ff7675","#d63031","CT"],["Trans","Trans","TypeScript","M8.5 7 3.5 12l5 5 M15.5 7l5 5-5 5 M13.5 4.5l-3 15","#81ecec","#00cec9","TR"]]},{"key":"play","title":"Sports, Games & Experiments","sub":"Fan experiences, games and hackathon prototypes","c1":"#38bdf8","c2":"#a3e635","items":[["stadium-command","Stadium command","JavaScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5l3.5 2.5-1.3 4h-4.4L8.5 10z M12 3v4.5 M15.5 10l4.8-1.5 M14.2 14l2.8 4 M9.8 14 7 18 M8.5 10 3.7 8.5","#48dbfb","#0abde3","SC"],["quantum-fan-platform","Quantum fan platform","TypeScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5l3.5 2.5-1.3 4h-4.4L8.5 10z M12 3v4.5 M15.5 10l4.8-1.5 M14.2 14l2.8 4 M9.8 14 7 18 M8.5 10 3.7 8.5","#a29bfe","#6c5ce7","QF"],["Premier-League-1","Premier League","JavaScript","M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7.5l3.5 2.5-1.3 4h-4.4L8.5 10z M12 3v4.5 M15.5 10l4.8-1.5 M14.2 14l2.8 4 M9.8 14 7 18 M8.5 10 3.7 8.5","#f8a5c2","#f78fb3","PL"],["copilot-adventure-game","Copilot adventure game","JavaScript","M7 8h10a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6h-4A4 4 0 0 1 3 13v-1a4 4 0 0 1 4-4z M7.5 10.5v3 M6 12h3 M15.5 11h.01 M17.5 13h.01","#1dd1a1","#10ac84","CA"],["Project-Pioneers","Project Pioneers","TypeScript","M12 15c-1.5 0-3-1.5-3-3 0-5 3-9 3-9s3 4 3 9c0 1.5-1.5 3-3 3z M9 12l-3 2.5V18l3-2 M15 12l3 2.5V18l-3-2 M12 18v3","#fdcb6e","#e17055","PP"],["iqoohackathon","iQOO hackathon","TypeScript","M7 8h10a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6h-4A4 4 0 0 1 3 13v-1a4 4 0 0 1 4-4z M7.5 10.5v3 M6 12h3 M15.5 11h.01 M17.5 13h.01","#c56cf0","#7158e2","IH"],["iqoo","iQOO","Kotlin","M7 8h10a4 4 0 0 1 4 4v1a4 4 0 0 1-7 2.6h-4A4 4 0 0 1 3 13v-1a4 4 0 0 1 4-4z M7.5 10.5v3 M6 12h3 M15.5 11h.01 M17.5 13h.01","#ff9ff3","#f368e0","IQ"]]}];
+const USER="Nagaraj1399";
+const LC={TypeScript:"#3178c6",JavaScript:"#f1e05a",Python:"#3572A5",HTML:"#e34c26",CSS:"#663399",Kotlin:"#A97BFF","":"#8b949e"};
+const pretty=n=>n.replace(/^[-_]+|[-_]+$/g,"").replace(/[-_]+/g," ").replace(/\s+/g," ").trim().split(" ").map(w=>w===w.toLowerCase()?({ai:"AI",dpi:"DPI",dpii:"DPI II",shl:"SHL",poc:"POC",ksp:"KSP",cnapp:"CNAPP",iqoo:"iQOO",iqoohackathon:"iQOO Hackathon",cloudrun:"Cloud Run",mcx:"MCX",upi:"UPI"}[w]||w[0].toUpperCase()+w.slice(1)):w).join(" ").replace("People s","People's");
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const list=document.getElementById("list"),chips=document.getElementById("chips"),q=document.getElementById("q");
+let n=0,filter="all";
+chips.insertAdjacentHTML("afterbegin",`<button class="chip on" data-f="all">All</button>`+DATA.map(c=>`<button class="chip" data-f="${c.key}">${esc(c.title)}</button>`).join(""));
+list.innerHTML=DATA.map(c=>`<section class="sec" data-k="${c.key}" style="--c1:${c.c1};--c2:${c.c2}">
+ <h2><em>${esc(c.title)}</em><small>${c.items.length} projects</small></h2><p class="sub">${esc(c.sub)}</p>
+ <div class="grid">${c.items.map(([r,d,l,ic,a,b,ini])=>{n++;const t=pretty(r);return `<a class="card" style="--c1:${a};--c2:${b}" href="https://github.com/${USER}/${r}" data-name="${esc(t)}" data-s="${esc((t+" "+d+" "+l+" "+c.title).toLowerCase())}">
+  <div class="top"><span class="badge"><svg viewBox="0 0 24 24"><path d="${ic}"/></svg><b>${ini}</b></span><span class="num">#${String(n).padStart(2,"0")}</span><span class="lang"><i style="background:${LC[l]||"#8b949e"}"></i>${l||"Project"}</span></div>
+  <h3>${esc(t)}</h3><p>${esc(d)}</p><span class="open">Open project ↗</span></a>`}).join("")}</div></section>`).join("");
+
+// reveal cards as they scroll in, one after another
+const io=new IntersectionObserver(es=>{let i=0;es.forEach(e=>{if(e.isIntersecting){const el=e.target;setTimeout(()=>el.classList.add("in"),(i++)*90);io.unobserve(el)}})},{threshold:.12});
+document.querySelectorAll(".card").forEach(c=>io.observe(c));
+
+function apply(){const s=q.value.trim().toLowerCase();let shown=0;
+ document.querySelectorAll(".sec").forEach(sec=>{let v=0;sec.querySelectorAll(".card").forEach(c=>{const ok=(filter==="all"||sec.dataset.k===filter)&&(!s||c.dataset.s.includes(s));c.classList.toggle("hide",!ok);if(ok){v++;c.classList.add("in")}});sec.classList.toggle("hide",!v);shown+=v});
+ document.getElementById("empty").classList.toggle("hide",!!shown)}
+chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;filter=b.dataset.f;chips.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b));apply()});
+q.addEventListener("input",apply);
+
+// typing roles
+const roles=["AI Engineer · agentic apps","Cloud Engineer · Google Cloud ACE","Full-stack developer · TypeScript & Python","Hackathon builder · "+n+" projects"];
+(function type(i=0,j=0,del=false){const el=document.getElementById("role"),w=roles[i];el.textContent="> "+w.slice(0,j);
+ if(!del&&j===w.length)return setTimeout(()=>type(i,j,true),1600);if(del&&j===0)return type((i+1)%roles.length,0,false);
+ setTimeout(()=>type(i,j+(del?-1:1),del),del?28:55)})();
+// counters
+document.querySelectorAll("[data-count]").forEach(el=>{const to=+el.dataset.count;let v=0;const t=setInterval(()=>{v=Math.min(to,v+Math.ceil(to/40));el.textContent=v+(to>9?"+":"");if(v>=to)clearInterval(t)},35)});
+
+// the walking guide robot
+const G=document.getElementById("guide"),B=document.getElementById("bubble");
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let busy=false,gx=24,gy=innerHeight-150;
+function place(x,y){gx=x;gy=y;G.style.left=x+"px";G.style.top=y+"px"}
+place(gx,gy);
+function say(t){B.textContent=t;B.style.animation="none";B.offsetHeight;B.style.animation=""}
+addEventListener("resize",()=>{if(!busy)place(Math.min(gx,innerWidth-100),Math.min(gy,innerHeight-130))});
+addEventListener("mousemove",e=>{const r=G.getBoundingClientRect(),dx=e.clientX-(r.left+42),dy=e.clientY-(r.top+40),m=Math.hypot(dx,dy)||1;
+ G.querySelectorAll(".pupil").forEach(p=>p.style.transform=`translate(${dx/m*2.4*(G.classList.contains("left")?-1:1)}px,${dy/m*2.4}px)`)});
+document.addEventListener("click",e=>{const card=e.target.closest(".card");if(!card||e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0)return;
+ e.preventDefault();if(busy)return;const url=card.href;if(reduce){location.href=url;return}
+ busy=true;const btn=card.querySelector(".open"),r=btn.getBoundingClientRect();
+ const tx=Math.max(4,Math.min(innerWidth-90,r.left-70)),ty=Math.max(70,Math.min(innerHeight-112,r.bottom-104));
+ const dist=Math.hypot(tx-gx,ty-gy),dur=Math.max(.45,Math.min(1.8,dist/520));
+ G.classList.toggle("left",tx<gx-4);G.classList.remove("press");G.classList.add("walking");
+ say("On my way to "+card.dataset.name+"!");
+ G.style.transitionDuration=dur+"s";place(tx,ty);
+ setTimeout(()=>{G.classList.remove("walking","left");G.classList.add("press");
+  setTimeout(()=>{btn.classList.add("pressed");say("Opening "+card.dataset.name+" 🚀")},380);
+  setTimeout(()=>{btn.classList.remove("pressed");G.classList.remove("press");busy=false;location.href=url},1150)},dur*1000);
+});
+addEventListener("pageshow",e=>{if(!e.persisted)return;busy=false;G.classList.remove("walking","press");say("Want to see another? Click a project 👇")});
+</script>
+</body>
+</html>

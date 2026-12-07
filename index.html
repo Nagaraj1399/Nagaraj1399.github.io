@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nagarajan R · AI Engineer Portfolio</title>
-<meta name="description" content="Nagarajan R - AI Engineer, Cloud Engineer (Google Cloud ACE) and hackathon builder. 69 agentic AI projects.">
+<title>Nagarajan R · Hackathon Projects</title>
+<meta name="description" content="Nagarajan R - hackathon builder. 69 agentic AI projects.">
 <style>
 :root{--bg:#070b16;--card:#0f1629cc;--line:#ffffff14;--txt:#e6edf3;--mut:#9aa6b8;--a:#ff6b6b;--b:#48dbfb;--c:#feca57}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -125,11 +125,10 @@ footer{text-align:center;color:var(--mut);padding:30px 5vw 120px;border-top:1px 
   <div class="stats">
    <div class="stat" style="animation-delay:.5s"><b data-count="69">0</b><span>Projects shipped</span></div>
    <div class="stat" style="animation-delay:.65s"><b data-count="5">0</b><span>Domains</span></div>
-   <div class="stat" style="animation-delay:.8s"><b>ACE</b><span>Google Cloud certified</span></div>
+   <div class="stat" style="animation-delay:.8s"><b>🏆</b><span>Hackathon builder</span></div>
   </div>
   <div class="cta">
    <a class="btn main" href="#projects">🤖 Explore projects</a>
-   <a class="btn" href="mailto:nagarajanr1399@gmail.com">✉️ Hire me</a>
   </div>
  </div>
  <div class="hero-bot">
@@ -155,7 +154,7 @@ footer{text-align:center;color:var(--mut);padding:30px 5vw 120px;border-top:1px 
  <div id="list"></div>
  <div class="empty hide" id="empty">No project matches that search.</div>
 </main>
-<footer>Built with 💜 by Nagarajan R · Madurai, India · <a href="mailto:nagarajanr1399@gmail.com">nagarajanr1399@gmail.com</a></footer>
+<footer>Built with 💜 by Nagarajan R · <a href="https://devpost.com/nagarajan1320">Devpost</a></footer>
 
 <div id="guide" aria-hidden="true">
  <div id="bubble">Hi! Click any project — I'll walk you there 👇</div>
@@ -205,7 +204,7 @@ chips.addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)retur
 q.addEventListener("input",apply);
 
 // typing roles
-const roles=["AI Engineer · agentic apps","Cloud Engineer · Google Cloud ACE","Full-stack developer · TypeScript & Python","Hackathon builder · "+n+" projects"];
+const roles=["Hackathon builder · "+n+" projects","Agentic AI · Voice · GovTech · FinTech","Built with Gemini · TypeScript · Python"];
 (function type(i=0,j=0,del=false){const el=document.getElementById("role"),w=roles[i];el.textContent="> "+w.slice(0,j);
  if(!del&&j===w.length)return setTimeout(()=>type(i,j,true),1600);if(del&&j===0)return type((i+1)%roles.length,0,false);
  setTimeout(()=>type(i,j+(del?-1:1),del),del?28:55)})();
